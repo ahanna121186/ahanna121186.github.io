@@ -25,6 +25,78 @@ title: "The Marginalia"
 
 ::: {.row .row-cols-1 .row-cols-md-2 .g-3 .mt-3}
 <div class="col"><div class="card h-100 edition-card">
+<img class="card-img-top edition-img" src="files/marginalia/edition-26.jpg" alt="Photo of Unpublished Thoughts" loading="lazy" onerror="this.remove()">
+<div class="card-body d-flex flex-column">
+<p class="edition-no">Edition 26</p>
+<h3 class="card-title h5">The Least of All Things</h3>
+<p class="card-text edition-book"><em>Unpublished Thoughts</em><br>Albert Camus</p>
+<p class="card-text edition-q"><span class="edition-q-label">A question for your margins</span>What's the smallest thing that made you genuinely happy this year? And what might you find if you stopped auditing your days long enough to notice it?</p>
+<a class="btn btn-outline-primary btn-sm mt-auto align-self-start" href="https://www.linkedin.com/pulse/marginalia-edition-26-least-all-things-andrew-a-hanna-oxobc/" target="_blank" rel="noopener">Read on LinkedIn</a>
+</div></div></div>
+<div class="col"><div class="card h-100 edition-card">
+<img class="card-img-top edition-img" src="files/marginalia/edition-25.jpg" alt="Photo of The Shack" loading="lazy" onerror="this.remove()">
+<div class="card-body d-flex flex-column">
+<p class="edition-no">Edition 25</p>
+<h3 class="card-title h5">A Hundred Times the First Day</h3>
+<p class="card-text edition-book"><em>The Shack</em><br>William P. Young</p>
+<p class="card-text edition-q"><span class="edition-q-label">A question for your margins</span>Who has forgiven you more times than you ever saw? And whose throat are you still holding — what would it take to declare your forgiveness, even just the first time?</p>
+<a class="btn btn-outline-primary btn-sm mt-auto align-self-start" href="https://www.linkedin.com/pulse/marginalia-edition-25-hundred-times-first-day-andrew-a-hanna-0xf2c/" target="_blank" rel="noopener">Read on LinkedIn</a>
+</div></div></div>
+<div class="col"><div class="card h-100 edition-card">
+<img class="card-img-top edition-img" src="files/marginalia/edition-24.jpg" alt="Photo of Meditations" loading="lazy" onerror="this.remove()">
+<div class="card-body d-flex flex-column">
+<p class="edition-no">Edition 24</p>
+<h3 class="card-title h5">Our Better Days</h3>
+<p class="card-text edition-book"><em>Meditations</em><br>Marcus Aurelius</p>
+<p class="card-text edition-q"><span class="edition-q-label">A question for your margins</span>What good thing in your life have you been saving for a better day? And what would it take to let today be one?</p>
+<a class="btn btn-outline-primary btn-sm mt-auto align-self-start" href="https://www.linkedin.com/pulse/marginalia-edition-24-our-better-days-andrew-a-hanna-miw5c/" target="_blank" rel="noopener">Read on LinkedIn</a>
+</div></div></div>
+<div class="col"><div class="card h-100 edition-card">
+<img class="card-img-top edition-img" src="files/marginalia/edition-23.jpg" alt="Photo of The Pensées" loading="lazy" onerror="this.remove()">
+<div class="card-body d-flex flex-column">
+<p class="edition-no">Edition 23</p>
+<h3 class="card-title h5">On a Par</h3>
+<p class="card-text edition-book"><em>The Pensées</em><br>Blaise Pascal</p>
+<p class="card-text edition-q"><span class="edition-q-label">A question for your margins</span>When you've faced a choice where both roads were right, and both were wrong, what actually decided it? And looking back, did you find the right answer — or have you spent the years since making it the answer?</p>
+<a class="btn btn-outline-primary btn-sm mt-auto align-self-start" href="https://www.linkedin.com/pulse/marginalia-edition-23-par-andrew-a-hanna-8ml9c/" target="_blank" rel="noopener">Read on LinkedIn</a>
+</div></div></div>
+<div class="col"><div class="card h-100 edition-card">
+<img class="card-img-top edition-img" src="files/marginalia/edition-22.jpg" alt="Photo of The Nasty Bits" loading="lazy" onerror="this.remove()">
+<div class="card-body d-flex flex-column">
+<p class="edition-no">Edition 22</p>
+<h3 class="card-title h5">One at a Time</h3>
+<p class="card-text edition-book"><em>The Nasty Bits</em><br>Anthony Bourdain</p>
+<p class="card-text edition-q"><span class="edition-q-label">A question for your margins</span>Where do you go to be proven wrong about people? And once you’re home, what do you do to keep the correction from fading?</p>
+<a class="btn btn-outline-primary btn-sm mt-auto align-self-start" href="https://www.linkedin.com/pulse/marginalia-edition-22-one-time-andrew-a-hanna-nnedc/" target="_blank" rel="noopener">Read on LinkedIn</a>
+</div></div></div>
+<div class="col"><div class="card h-100 edition-card">
+<img class="card-img-top edition-img" src="files/marginalia/edition-21.jpg" alt="Photo of The Sickness Unto Death" loading="lazy" onerror="this.remove()">
+<div class="card-body d-flex flex-column">
+<p class="edition-no">Edition 21</p>
+<h3 class="card-title h5">As If It Were Nothing at All</h3>
+<p class="card-text edition-book"><em>The Sickness Unto Death</em><br>Søren Kierkegaard</p>
+<p class="card-text edition-q"><span class="edition-q-label">A question for your margins</span>What's something you love that might say you've let slip away slowly enough that no one, including you, has noticed? And who in your life still dreams out loud — and when did you last let them pull you in?</p>
+<a class="btn btn-outline-primary btn-sm mt-auto align-self-start" href="https://www.linkedin.com/pulse/marginalia-edition-21-were-nothing-all-andrew-a-hanna-dse0e/" target="_blank" rel="noopener">Read on LinkedIn</a>
+</div></div></div>
+<div class="col"><div class="card h-100 edition-card">
+<img class="card-img-top edition-img" src="files/marginalia/edition-20.jpg" alt="Photo of The Four Loves" loading="lazy" onerror="this.remove()">
+<div class="card-body d-flex flex-column">
+<p class="edition-no">Edition 20</p>
+<h3 class="card-title h5">The Unnecessary Things</h3>
+<p class="card-text edition-book"><em>The Four Loves</em><br>C.S. Lewis</p>
+<p class="card-text edition-q"><span class="edition-q-label">A question for your margins</span>Who has been a good friend to you — the unnecessary kind, the kind who never had to be? And how long has it been since you told them?</p>
+<a class="btn btn-outline-primary btn-sm mt-auto align-self-start" href="https://www.linkedin.com/pulse/marginalia-edition-20-unnecessary-things-andrew-a-hanna-okbac/" target="_blank" rel="noopener">Read on LinkedIn</a>
+</div></div></div>
+<div class="col"><div class="card h-100 edition-card">
+<img class="card-img-top edition-img" src="files/marginalia/edition-19.jpg" alt="Photo of A Gentleman in Moscow" loading="lazy" onerror="this.remove()">
+<div class="card-body d-flex flex-column">
+<p class="edition-no">Edition 19</p>
+<h3 class="card-title h5">A Single Chord</h3>
+<p class="card-text edition-book"><em>A Gentleman in Moscow</em><br>Amor Towles</p>
+<p class="card-text edition-q"><span class="edition-q-label">A question for your margins</span>Who have you turned away at the gate because of the strength of a single chord? And how would you ever know, if no one was there to tell you who they were?</p>
+<a class="btn btn-outline-primary btn-sm mt-auto align-self-start" href="https://www.linkedin.com/pulse/marginalia-edition-19-single-chord-andrew-a-hanna-3mazc/" target="_blank" rel="noopener">Read on LinkedIn</a>
+</div></div></div>
+<div class="col"><div class="card h-100 edition-card">
 <img class="card-img-top edition-img" src="files/marginalia/edition-18.jpg" alt="Photo of Thinking, Fast and Slow" loading="lazy" onerror="this.remove()">
 <div class="card-body d-flex flex-column">
 <p class="edition-no">Edition 18</p>
