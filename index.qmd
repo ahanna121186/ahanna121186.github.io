@@ -1,42 +1,48 @@
 ---
 # The block between the --- lines is this page's "front matter" (settings for this page only).
-title: "Andrew A. Hanna, Ph.D."
-# "about" is a built-in Quarto layout for personal home pages. It puts a photo and
-# link buttons beside your bio. The "trestles" template places them in a left sidebar.
-about:
-  template: trestles
-  image: files/profile.png
-  image-alt: "Headshot of Andrew Hanna"
-  image-width: 14em
-  links:
-    - icon: envelope
-      text: Email
-      href: mailto:ahanna3@unl.edu
-    - icon: file-earmark-person
-      text: CV
-      href: files/Hanna_CV.pdf
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/andrew-a-hanna-46308014/
-    - icon: github
-      text: GitHub
-      href: https://github.com/ahanna121186
-    - icon: mortarboard
-      text: Google Scholar
-      href: https://scholar.google.com/citations?user=157HxqsAAAAJ&hl=en&oi=ao
-    - icon: person-vcard
-      text: ORCID
-      href: https://orcid.org/0000-0002-5134-7915
-    - icon: journal-text
-      text: ResearchGate
-      href: https://www.researchgate.net/profile/Andrew-Hanna-6
-    - icon: folder2-open
-      text: OSF
-      href: https://osf.io/my-projects?tab=1&page=1
-    - icon: easel
-      text: Instats
-      href: https://instats.org/expert/andrew-hanna?view=About
+# "pagetitle" sets the browser-tab title without printing a big title at the top of the page;
+# the name is shown inside the welcome banner below instead.
+pagetitle: "Andrew A. Hanna, Ph.D."
 ---
+
+<!-- HOW THIS PAGE IS LAID OUT
+     The home page is built from a few labeled boxes. Each one starts with
+     ::: {.something} and ends with a matching :::. Their look comes from the
+     "Home page" section at the bottom of styles.scss.
+
+       .home-hero      the banner: photo, name, title, and link buttons
+       .home-featured  the row of cards (workshop site, methods resources, ...)
+       .home-two-col   research interests and recent highlights side by side
+
+     LINK BUTTONS: each button looks like  [[]{.bi .bi-envelope} Email](mailto:...)
+     The part in {.bi .bi-...} is the icon. Icon names come from
+     https://icons.getbootstrap.com (for example bi-linkedin, bi-github). -->
+
+::: {.home-hero}
+![](files/profile.png){.home-photo fig-alt="Headshot of Andrew Hanna"}
+
+::: {.home-intro}
+# Andrew A. Hanna, Ph.D.
+
+[Assistant Professor of Management · University of Nebraska–Lincoln]{.home-role}
+
+[I study how leadership emerges in groups and teams, and how researchers can better model the latent constructs these questions require.]{.home-tagline}
+
+::: {.home-links}
+[[]{.bi .bi-envelope} Email](mailto:ahanna3@unl.edu)
+[[]{.bi .bi-file-earmark-person} CV](files/Hanna_CV.pdf)
+[[]{.bi .bi-linkedin} LinkedIn](https://www.linkedin.com/in/andrew-a-hanna-46308014/)
+[[]{.bi .bi-mortarboard} Google Scholar](https://scholar.google.com/citations?user=157HxqsAAAAJ&hl=en&oi=ao)
+[[]{.bi .bi-person-vcard} ORCID](https://orcid.org/0000-0002-5134-7915)
+[[]{.bi .bi-journal-text} ResearchGate](https://www.researchgate.net/profile/Andrew-Hanna-6)
+[[]{.bi .bi-folder2-open} OSF](https://osf.io/my-projects?tab=1&page=1)
+[[]{.bi .bi-easel} Instats](https://instats.org/expert/andrew-hanna?view=About)
+[[]{.bi .bi-github} GitHub](https://github.com/ahanna121186)
+:::
+:::
+:::
+
+## About
 
 I am an Assistant Professor of Management in the Department of Management at the University of Nebraska-Lincoln, where I am also a Seacrest Teaching Fellow. I earned my B.S.B.A., M.B.A., and Ph.D. in Business (Management) from UNL, completing the Ph.D. in 2021 under Larry J. Williams and Troy A. Smith.
 
@@ -44,22 +50,62 @@ My research sits at the intersection of **leadership** and **research methodolog
 
 I am active in the Academy of Management's Research Methods Division, where I serve as the 2026 AOM-CARMA Consortium Chair, and I serve on the Board of Directors of the Southern Management Association. I also teach entrepreneurship, organizational behavior, and design thinking, and I research how AI can be integrated into teaching.
 
+## Featured
+
+<!-- Each card is one ::: {.feature-card} block. The first line is the small
+     label, the link is the card's title, and the last line is a short description.
+     To add a card, copy one block; to remove one, delete the whole block. -->
+
+::: {.home-featured}
+::: {.feature-card}
+[Workshop · January 2027]{.feature-label}
+
+#### [Latent Variable Analysis Workshop](https://ahanna121186.github.io/latentvariableworkshop/)
+
+Notes, practice data, and labs you can run in your browser, from my two-day AOM Community Accelerator Program-CARMA workshop in Pristina, Kosovo.
+:::
+
+::: {.feature-card}
+[Resource guide]{.feature-label}
+
+#### [Factor Analysis and Model Fit](factor-analysis-resources.qmd)
+
+A curated reading list organized by the questions researchers ask about exploratory and confirmatory factor analysis and model fit.
+:::
+
+::: {.feature-card}
+[Essay series]{.feature-label}
+
+#### [The Marginalia](marginalia.qmd)
+
+A recurring literary essay series revisiting books that have shaped my thinking, each ending with a question for readers.
+:::
+:::
+
+::: {.home-two-col}
+::: {}
 ## Research interests
 
 - Informal and emergent leadership
 - Multiple team membership
 - Structural equation modeling and latent variable methodology
 - Multidimensional constructs, parceling, and model fit
+:::
 
+::: {}
 ## Recent highlights
 
 - **2026:** Received the AOM Network of Leadership Scholars Early Career Rising Star Award.
 - **2026:** Named Journal of Organizational Behavior's 2025 Reviewer of the Year.
 - **2026:** *Methods and theory for using parcels in management research* (with L. J. Williams and T. A. Smith) published in the *Journal of Management*.
-- **Upcoming:** Southern Management Association meeting (October 2026) and an invited talk for the AOM Community Accelerator Program in Riga, Latvia (April 2027).
+- **Upcoming:** A latent variable analysis workshop for the Kosovian Academy of Management in Pristina, Kosovo (January 2027) and an invited talk for the AOM Community Accelerator Program in Riga, Latvia (April 2027).
+:::
+:::
 
 ## Contact
 
-Department of Management, University of Nebraska-Lincoln
-730 North 14th Street, Ste. 325D, Lincoln, NE 68588-0405
-[ahanna3@unl.edu](mailto:ahanna3@unl.edu)
+<!-- Lines starting with "|" keep their line breaks, which is what an address needs. -->
+
+| Department of Management, University of Nebraska-Lincoln
+| 730 North 14th Street, Ste. 325D, Lincoln, NE 68588-0405
+| [ahanna3@unl.edu](mailto:ahanna3@unl.edu)
