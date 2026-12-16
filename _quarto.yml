@@ -29,7 +29,7 @@ website:
       - href: service.qmd
         text: Service & Awards
       - href: factor-analysis-resources.qmd
-        text: SMA Methods Resources
+        text: Methods Resources
       - href: marginalia.qmd
         text: The Marginalia
       - href: cv.qmd
