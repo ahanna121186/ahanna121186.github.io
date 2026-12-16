@@ -111,3 +111,6 @@ h2 { border-bottom: 1px solid #ddd; padding-bottom: .25rem; margin-top: 2.2rem; 
   .home-intro h1 { font-size: 1.75rem; }
   .home-two-col { grid-template-columns: 1fr; gap: 0; }
 }
+
+// Hide the "#" link icon Quarto adds to headings inside the cards
+.feature-card .anchorjs-link { display: none; }
