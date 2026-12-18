@@ -25,6 +25,15 @@ title: "The Marginalia"
 
 ::: {.row .row-cols-1 .row-cols-md-2 .g-3 .mt-3}
 <div class="col"><div class="card h-100 edition-card">
+<img class="card-img-top edition-img" src="files/marginalia/edition-27.jpg" alt="Photo of Walden" loading="lazy" onerror="this.remove()">
+<div class="card-body d-flex flex-column">
+<p class="edition-no">Edition 27</p>
+<h3 class="card-title h5">The Music We Each Hear</h3>
+<p class="card-text edition-book"><em>Walden</em><br>Henry David Thoreau</p>
+<p class="card-text edition-q"><span class="edition-q-label">A question for your margins</span>Whose music have you been criticizing simply because it isn't yours? And what would it actually cost you to let them keep stepping to it?</p>
+<a class="btn btn-outline-primary btn-sm mt-auto align-self-start" href="https://www.linkedin.com/pulse/marginalia-edition-27-music-we-hear-andrew-a-hanna-xxhmc/" target="_blank" rel="noopener">Read on LinkedIn</a>
+</div></div></div>
+<div class="col"><div class="card h-100 edition-card">
 <img class="card-img-top edition-img" src="files/marginalia/edition-26.jpg" alt="Photo of Unpublished Thoughts" loading="lazy" onerror="this.remove()">
 <div class="card-body d-flex flex-column">
 <p class="edition-no">Edition 26</p>
